@@ -8,7 +8,7 @@ Right now I'm building teaching tools, because explaining something is the faste
 
 ### What I'm working on
 
-**[math1b-concept-tutor](https://github.com/manyaveerbhadoo/math1b-concept-tutor)** — a Discord bot for UCI's MATH 1B that explains the *idea* behind a step a student is stuck on, and is architecturally incapable of giving away an answer.
+**[math1b-concept-tutor](https://github.com/manyaveerbhadoo/math1b-concept-tutor)** — a Discord bot that explains the *idea* behind a step a student is stuck on, and is architecturally incapable of giving away an answer.
 
 - Identifies which pre-calculus concept a step uses through symbolic pattern matching in SymPy, then reads a pre-written explanation from a data file. It never solves, never simplifies toward a result, and never confirms whether a step was right.
 - There is no answer stored anywhere and no model generating one, so there is nothing to jailbreak. The safety property comes from the architecture, not from a filter bolted on top.
